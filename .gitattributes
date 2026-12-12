@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.h5ad -text
+*.npz -text
